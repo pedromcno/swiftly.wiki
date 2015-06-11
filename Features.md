@@ -1,4 +1,5 @@
 * Retrieve Bank Data (Name, Branch Name, Address, Country) by:
+
 ** bank code
 ** bic number
 ** IBAN number
