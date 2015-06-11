@@ -16,20 +16,20 @@ EXAMPLE:
 	}
 
 FIND BANK BY BIC
-banks[COBA]
+- banks[COBA]
 
 FIND BRANCHES BY BIC
-banks[COBA].findByBIC(COBADEFFXXX)
-[{name: "CC SP"},{name: "GF-B48"}]
+- banks[COBA].findByBIC(COBADEFFXXX)
+- [{name: "CC SP"},{name: "GF-B48"}]
 
 FIND BANK BY CODE
-banks[codes.bankID]
+- banks[codes.bankID]
 
 FIND BRANCH BY CODE
-banks[codes.bankID].branches[codes.branchId]
+- banks[codes.bankID].branches[codes.branchId]
 
 FIND BICS BY CODE
-banks[codes.bankID].branches[codes.branchId].bic
+- banks[codes.bankID].branches[codes.branchId].bic
 
 FIND CODES BY BIC
-banks[COBA].findByBIC(COBADEFFXXX).code
+- banks[COBA].findByBIC(COBADEFFXXX).code
