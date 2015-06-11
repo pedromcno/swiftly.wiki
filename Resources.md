@@ -1,3 +1,8 @@
+Europe (Code = HEBIC) - updated daily?
+- Name + BIC
+- updated daily
+- [Download](https://www.ecb.europa.eu/stats/money/mfi/general/html/daily_list.en.html)
+
 German Bank Data 
 - Name + BIC + Code (BLZ)
 - updated every 3 months
@@ -8,7 +13,3 @@ Greek (Name + Code
 - updated every 3 months
 - [Download](http://www.hba.gr/english/Hebic/hebic.asp)
 
-Europe (Code = HEBIC) - updated daily?
-- Name + BIC
-- updated daily
-- [Download](https://www.ecb.europa.eu/stats/money/mfi/general/html/daily_list.en.html)
