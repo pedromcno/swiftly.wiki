@@ -11,17 +11,13 @@
 
 * Convert Account Number & Bank Code to IBAN & BIC
 
-* Account Number
-    * format check
+* Extract BIC from IBAN
 
-* Bank Code Validation
-    * format check
-
-* IBAN Validation
-    * format check
-
-* SWIFT/BIC Validation
-    * format check
+* Format Check
+    * Account Number
+    * Bank Code Validation
+    * IBAN Validation
+    * SWIFT/BIC Validation
 
 * Credit Card Validation
     * retrieve card type
