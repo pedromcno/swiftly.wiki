@@ -1,17 +1,19 @@
-banks: {
-	COBA: {
-		name: "Commerzbank",
-		branches: [
-			{name: "Filiale Berlin 1", bic: ["COBADEBBXXX"], code: ["10040000"]},
-			{name: "CC SP", bic: ["COBADEFFXXX"], code: ["10040010"]},
-			{name: "GF-B48", bic: ["COBADEFFXXX"], code: ["10040048"]}
-		]
-	}
-}
+EXAMPLE:
 
-codes: {
-	10040000: [{bankID: COBA, branchID: 0}]
-}
+	banks: {
+		COBA: {
+			name: "Commerzbank",
+			branches: [
+				{name: "Filiale Berlin 1", bic: ["COBADEBBXXX"], code: ["10040000"]},
+				{name: "CC SP", bic: ["COBADEFFXXX"], code: ["10040010"]},
+				{name: "GF-B48", bic: ["COBADEFFXXX"], code: ["10040048"]}
+			]
+		}
+	}
+
+	codes: {
+		10040000: [{bankID: COBA, branchID: 0}]
+	}
 
 FIND BANK BY BIC
 banks[COBA]
