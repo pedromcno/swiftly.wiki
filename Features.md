@@ -1,8 +1,8 @@
 * Retrieve Bank Data (Name, Branch Name, Address, Country) by:
 
-** bank code
-** bic number
-** IBAN number
+    * bank code
+    * bic number
+    * IBAN number
 
 Fuzzy search for Bank Data by:
 - name
